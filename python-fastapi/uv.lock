@@ -537,15 +537,15 @@ wheels = [
 
 [[package]]
 name = "orangecheck"
-version = "3.22.0"
+version = "3.23.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "httpx" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b4/be/914c9ef93847100a4f5053db0bf614a82df782e68ca9e7a674cbc91a595e/orangecheck-3.22.0.tar.gz", hash = "sha256:3f26fbc9398de612aa0442b8f96fa2551b26662442002b4b3b9ffe8ec18a6ee1", size = 203135, upload-time = "2026-11-25T01:18:11.968Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/ae/c4fd16004cece3b4a605077e800b19bb082583cbe22e7308b42041fb8591/orangecheck-3.23.0.tar.gz", hash = "sha256:322950bce5f92b61ea4f44042587c8bb3bdcab193c472c717e19c068fdbe595a", size = 207274, upload-time = "2026-11-29T12:37:30.323Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b2/98/51b98ef87273d2a23e1066291ab40abdbc427b38ff55d38f0ffa82d86b09/orangecheck-3.22.0-py3-none-any.whl", hash = "sha256:65e63dfebd887413b28cd6fb9393bd09ea2b1b266e4b1e4998f851fe8dff0d1e", size = 110496, upload-time = "2026-11-25T01:18:10.975Z" },
+    { url = "https://files.pythonhosted.org/packages/31/fa/a3da2ba06e1a094c29884064b03cfc954bd8d712d6ba08829acfa2c24b26/orangecheck-3.23.0-py3-none-any.whl", hash = "sha256:539482c059f94ec5324ec782e0ba6d14c83bb3dcc7419927249210ca9c557591", size = 112573, upload-time = "2026-11-29T12:37:29.11Z" },
 ]
 
 [[package]]
