@@ -20,8 +20,20 @@ jobs:
         # A path into someone's home directory names a person in a public repo
         # and works on one machine only.
         name: No absolute home-directory paths
+        # pull-requests and statuses are the release-age step's; this block replaces the workflow's.
+        permissions:
+            contents: read
+            pull-requests: read
+            statuses: write
         runs-on: ubuntu-latest
         steps:
+            # Release age (oc-packages RENOVATE.md): a Renovate PR waits here, before any install.
+            - name: Third-party versions at least a day old
+              if: >-
+                  github.event_name == 'pull_request' && startsWith(github.head_ref, 'renovate/') &&
+                  github.event.pull_request.head.repo.full_name == github.repository
+              uses: orangecheck/oc-packages/.github/actions/release-age@main
+
             - uses: actions/checkout@v5
               with:
                   fetch-depth: 0
@@ -40,6 +52,7 @@ jobs:
 
     node-next:
         name: node-next (Node ${{ matrix.node }})
+        needs: [hygiene]
         runs-on: ubuntu-latest
         strategy:
             matrix:
@@ -63,6 +76,7 @@ jobs:
 
     python-fastapi:
         name: python-fastapi (Python ${{ matrix.python }})
+        needs: [hygiene]
         runs-on: ubuntu-latest
         strategy:
             matrix:
