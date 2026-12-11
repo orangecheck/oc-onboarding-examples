@@ -21,7 +21,7 @@
         "@orangecheck/auth-core": "^2.34.0",
         "@orangecheck/me-client": "^0.71.0",
         "jose": "^6.2.2",
-        "next": "16.4.2",
+        "next": "16.4.6",
         "react": "19.2.6",
         "react-dom": "19.2.6"
     },
@@ -30,7 +30,7 @@
         "@types/react": "^19.0.7",
         "@types/react-dom": "^19.0.3",
         "eslint": "^9.39.5",
-        "eslint-config-next": "16.4.2",
+        "eslint-config-next": "16.4.6",
         "prettier": "^3.4.2",
         "typescript": "^5.7.3",
         "vitest": "^4.1.11"
